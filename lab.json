@@ -1,0 +1,18 @@
+{
+  "id": "arabic-lab",
+  "repo": "arabic-lab",
+  "name": "Arabic",
+  "shortName": "Arabic",
+  "title": "Arabic: story lessons for ages 8 to 12 | Learn with Famza",
+  "description": "Everyday Arabic for complete beginners aged 8 to 12, told as a story: greetings, letters, long and short sounds, home and food words. A first look.",
+  "about": "Arabic is a set of story lessons for complete beginners aged 8 to 12. At Moon House, a crackly telephone rings every day, and children solve who is calling by learning greetings, letters, sounds and words for home and food. It is a first look that builds ideas children meet later at IGCSE.",
+  "icon": "🦊",
+  "themeColour": "#2b3a6b",
+  "offline": true,
+  "notes": [
+    "It teaches everyday Modern Standard Arabic, with vowel marks and a reading help in English letters. Every word was checked against a dictionary. No Arabic teacher has read it yet.",
+    "There are no verses, prayers or religious teaching in it.",
+    "The Arabic letters are Noto Naskh Arabic, under the SIL Open Font License (fonts/NASKH-LICENCE.txt).",
+    "There is no Arabic voice in the app. Home activities ask somebody who speaks Arabic to say the words."
+  ]
+}

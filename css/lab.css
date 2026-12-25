@@ -1,0 +1,18 @@
+/* Arabic only. Clear Naskh letters with their vowel marks, shipped with the app: Noto Naskh Arabic (fonts/NASKH-LICENCE.txt) */
+@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/naskh-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFE}
+/* js/lab.js puts every run of Arabic into <bdi class="ar" lang="ar">: right to left inside, never mixed up with the English around it.
+   The marks sit above and below the letters, so the lines need room and the letters need size */
+bdi.ar{direction:rtl;unicode-bidi:isolate;font-family:'Noto Naskh Arabic','Geeza Pro','Traditional Arabic',serif;font-weight:600;font-style:normal;font-size:1.36em;line-height:1.75;letter-spacing:0;white-space:nowrap;text-transform:none;padding:0 .08em}
+.opt bdi.ar,.chip bdi.ar,.slot2 bdi.ar{font-size:1.42em;line-height:1.7}
+/* an answer that is Arabic and nothing else is bigger */
+.opt.ao{padding-top:2px;padding-bottom:6px}
+.opt.ao bdi.ar{font-size:1.9em}
+.sheet .wbig bdi.ar{font-size:1.4em}
+.btn bdi.ar{font-size:1.25em;line-height:1.5}
+/* the word buttons inside a sentence keep script and reading help together on one line */
+.wd{white-space:nowrap}
+.wd bdi.ar{line-height:1.6}
+.sheet .wd,.chip{white-space:normal}
+/* no "Say it" with a device voice: most devices have no Arabic voice, or a wrong one */
+#wsay{display:none!important}
+@media (max-width:360px){bdi.ar{font-size:1.28em}}
