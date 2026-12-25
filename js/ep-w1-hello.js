@@ -24,7 +24,7 @@ NEXT.episode({
   concepts:['hello-back','hello-time'],words:['sabah','noor','masaa','shukran'],
   hook:[
     {who:'narrator',fx:'whoosh',say:'Moon House is an old guest house beside a garden of date palms, in a warm, sandy country. Its Arabic name, Bayt al-Qamar, is over the arch: بَيْت القَمَر.'},
-    {who:'narrator',say:'Rameen has come from Pakistan to stay for the winter. She knows exactly no Arabic. Layth lives next door and brings the dates.'},
+    {who:'narrator',say:'Rameen has come from Pakistan to stay for the autumn. She knows exactly no Arabic. Layth lives next door and brings the dates.'},
     {who:'nabil',face:'happy',say:'Good morning! I am Amm Nabil. (“’Amm” means uncle. Everybody here calls me that.) Breakfast is ready. I do not call it burnt. I call it very finished.'},
     {who:'mishmish',face:'smug',say:'I am Mishmish, a fennec fox. I am a wild animal, not a pet. Amm Nabil has looked after me since I was a hurt cub. I have the biggest ears in the house. If you want to know what somebody said, ask me. I heard it!'},
     {who:'narrator',fx:'countdown',say:'The old telephone in the hall rings. Amm Nabil has butter on both hands. “Rameen, would you answer it, please?”'},

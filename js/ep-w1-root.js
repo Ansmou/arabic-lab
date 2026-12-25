@@ -27,7 +27,7 @@ NEXT.episode({
     {who:'narrator',scene:'hall',fx:'countdown',say:'The sun is low, and the telephone in the hall rings for the last time.'},
     {who:'widad',radio:true,face:'cheer',say:'Masaa al-khayr! I have landed! Tell Nabil: no Tabkh today! He must not touch the Tabkh! I am on my... krrk...'},
     {who:'rameen',face:'think',say:'Masaa an-noor! No WHAT? Oh. She is gone. Tabkh. How do you write that, Layth?'},
-    {who:'layth',face:'happy',say:'طَبْخ. Three letters: ط, ب, خ. And three small marks.'},
+    {who:'layth',face:'happy',say:'طَبْخ. Three letters: ط, ب, خ. And two small marks.'},
     {who:'rameen',face:'wow',scene:'kitchen',say:'But I know those three! Look, they are on the kitchen tile, and on the box. مَطْبَخ, maTbakh. The same three, in the same order!'},
     {who:'mishmish',face:'smug',say:'That is only luck. My cousin is a wolf, and nobody has ever mixed us up.'},
     {who:'nabil',face:'smug',say:'Words have cousins too, Mishmish. Some families are very large.'}
